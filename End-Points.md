@@ -86,6 +86,52 @@ Requires:
         "description": "description" // limit to 256 chars
     }
 
+Example `POST`:
+
+Payload:
+
+    {
+        "lat": 43.161,
+        "radius": 4,
+        "topics": "FeelThBern BernieSanders",
+        "expires": 30,
+        "lng": -77.6109,
+        "description": "Mah test beacon."
+    }
+
+Response:    
+
+    {
+        "beacon": {
+            "radius": 4,
+            "lat": 43.161,
+            "expire_datetime": "2016-04-09 19:05:15.193270",
+            "topics": "FeelThBern BernieSanders",
+            "group_id": "None",
+            "description": "Mah test beacon.",
+            "group": null,
+            "creator_id": "93851edd-723a-4a5a-9bec-684ca4218123",
+            "creator": null,
+            "id": "4c85bb4d-4e79-4d93-8820-b265e4b65e6d",
+            "creation_datetime": "2016-04-09 22:35:15",
+            "lng": -77.6109
+        },
+        "topics": [
+            {
+                "beacon_id": "None",
+                "id": "995be906-1878-4d69-9598-28bd4fa484e8",
+                "topic": "feelthbern",
+                "creation_datetime": "2016-04-09 22:35:15"
+            },
+            {
+                "beacon_id": "None",
+                "id": "6ef0a0f5-0359-4e1e-b8ec-e8cb220a87f7",
+                "topic": "berniesanders",
+                "creation_datetime": "2016-04-09 22:35:15"
+            }
+        ]
+    }
+
 ### Beacon
 
 End Point: `/api/beacons/{id}`
