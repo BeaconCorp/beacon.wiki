@@ -79,12 +79,48 @@ End Point: `/api/beacons`
 
 Supports: `GET`, `POST`
 
-Requires:
+Example `GET`:
 
-    {
-        "topic": "topic", // single hash tag, limited to 32 chars
-        "description": "description" // limit to 256 chars
-    }
+    http://localhost:6543/api/beacons/_search?topic=%23FeelTheBern&lat=43.161&lng=-77.6109&radius=4
+
+    topic=<topic>
+    lat=<lat>
+    lng=<lng>
+    radius=<radius> // hard code for 4
+
+Response:
+
+    [
+        {
+            "description": "Mah test beacon.",
+            "creator_id": "9841f8ed-8aa5-4cfb-8953-eadeddc96c11",
+            "expire_datetime": "2016-04-09 20:15:06.461637",
+            "lng": -77.6109,
+            "radius": 4,
+            "group_id": "None",
+            "id": "56a0530d-bafc-4a9a-99a1-e8f99a220cef",
+            "creator": {
+                "email": "system",
+                "id": "9841f8ed-8aa5-4cfb-8953-eadeddc96c11",
+                "user_type": 1,
+                "token": "e3c7c1c9-c8bf-4bcf-bf0f-c03904c22b7c",
+                "creation_datetime": "2016-04-09 23:45:03",
+                "first": "SYSTEM",
+                "token_expire_datetime": "2026-04-07 19:45:06.416431",
+                "last": "USER"
+            },
+            "lat": 43.161,
+            "group": null,
+            "creation_datetime": "2016-04-09 23:45:06",
+            "topics": {
+                "creation_datetime": "2016-04-09 23:45:06",
+                "id": "81e80717-46ec-4190-9b4b-2a537971ee2a",
+                "topic": "feelthebern",
+                "beacon_id": "56a0530d-bafc-4a9a-99a1-e8f99a220cef"
+            }
+        }
+    ]
+
 
 Example `POST`:
 
