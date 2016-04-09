@@ -92,7 +92,8 @@ End Point: `/api/beacons/{id}`
 
 Supports: `GET`, `PUT`, `DELETE`
 
-Requires
+Requires:
+
     {
         "topic": "topic", // single hash tag, limited to 32 chars
         "description": "description" // limit to 256 chars
