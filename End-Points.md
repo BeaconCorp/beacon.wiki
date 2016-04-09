@@ -35,7 +35,7 @@ Requires:
 
 End Point: `/api/users/{id}`
 
-Supports: `GET`, 'PUT', 'DELETE'
+Supports: `GET`, `PUT`, `DELETE`
 
 ### Topic
 
