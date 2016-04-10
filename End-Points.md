@@ -91,33 +91,27 @@ Example `GET`:
 Response:
 
     [
-        {
-            "description": "Mah test beacon.",
-            "creator_id": "9841f8ed-8aa5-4cfb-8953-eadeddc96c11",
-            "expire_datetime": "2016-04-09 20:15:06.461637",
+         {
+            "creation_datetime": "2016-04-10 00:49:11",
             "lng": -77.6109,
-            "radius": 4,
             "group_id": "None",
-            "id": "56a0530d-bafc-4a9a-99a1-e8f99a220cef",
             "creator": {
-                "email": "system",
-                "id": "9841f8ed-8aa5-4cfb-8953-eadeddc96c11",
+                "token_expire_datetime": "2026-04-07 20:49:30.064797",
                 "user_type": 1,
-                "token": "e3c7c1c9-c8bf-4bcf-bf0f-c03904c22b7c",
-                "creation_datetime": "2016-04-09 23:45:03",
+                "last": "USER",
+                "id": "efb539b5-d470-44ce-974f-4413c807ed44",
                 "first": "SYSTEM",
-                "token_expire_datetime": "2026-04-07 19:45:06.416431",
-                "last": "USER"
+                "creation_datetime": "2016-04-10 00:49:09",
+                "token": "5f8cf94d-944c-44fb-a61b-6565ae855b27",
+                "email": "system"
             },
+            "id": "f77afe17-9ed9-4391-a965-8fd9623a029b",
+            "topics": "FeelTheBern BernieSanders",
+            "expire_datetime": "2016-04-09 21:19:11.551928",
             "lat": 43.161,
-            "group": null,
-            "creation_datetime": "2016-04-09 23:45:06",
-            "topics": {
-                "creation_datetime": "2016-04-09 23:45:06",
-                "id": "81e80717-46ec-4190-9b4b-2a537971ee2a",
-                "topic": "feelthebern",
-                "beacon_id": "56a0530d-bafc-4a9a-99a1-e8f99a220cef"
-            }
+            "description": "Mah test beacon.",
+            "radius": 4,
+            "creator_id": "efb539b5-d470-44ce-974f-4413c807ed44"
         }
     ]
 
