@@ -11,6 +11,19 @@ Requires:
         "password": "", // note: sha256 hashed password
     }
 
+Response:
+
+    {
+        "birthday_datetime": "1995-04-10",
+        "id": "507aa84d-7ae9-4584-937f-488e3c402117",
+        "first": "Nota",
+        "bio": "I may or may not be human ...",
+        "last": "Roboterton",
+        "gender": "5",
+        "creation_datetime": "2016-04-10 04:30:28",
+        "token": "90c5158d-415f-4822-93e0-31d9b20e4852"
+    }
+
 ### Logout
 
 End point: `/api/users/logout`
