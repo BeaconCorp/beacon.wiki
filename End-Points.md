@@ -34,6 +34,38 @@ Requires:
 
     {}
 
+### Registration
+
+End point: `/api/users/register`
+
+Supports: `POST`
+
+Requires:
+
+    {
+        "password": "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8",
+        "zipcode": "90210",
+        "gender": 5,
+        "bio": "I may or may not be human ...",
+        "email": "a@a.com",
+        "birthday_datetime": "1995-04-10",
+        "first": "Nota",
+        "last": "Roboterton"
+    }
+
+Response:
+
+    {
+        "last": "Roboterton",
+        "birthday_datetime": "1995-04-10",
+        "first": "Nota",
+        "id": "c4c40002-e60b-438c-825a-5ea90fa73cc1",
+        "gender": 5,
+        "creation_datetime": "2016-04-10 04:35:03",
+        "bio": "I may or may not be human ..."
+    }
+
+
 ### Users
 
 End point: `/api/users`
@@ -49,16 +81,6 @@ Requires:
 End Point: `/api/users/{id}`
 
 Supports: `GET`, `PUT`, `DELETE`
-
-### Topic
-
-End Point: `/api/topics?s=<topic>`
-
-Supports: `GET`
-
-Requires:
-
-    {}
 
 ### Groups
 
