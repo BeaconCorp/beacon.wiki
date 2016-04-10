@@ -106,7 +106,10 @@ Response:
                 "email": "system"
             },
             "id": "f77afe17-9ed9-4391-a965-8fd9623a029b",
-            "topics": "FeelTheBern BernieSanders",
+            "topics": [
+                "#FeelTheBern",
+                "#BernieSanders"
+            ],
             "expire_datetime": "2016-04-09 21:19:11.551928",
             "lat": 43.161,
             "description": "Mah test beacon.",
