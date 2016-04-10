@@ -135,33 +135,19 @@ Payload:
 Response:    
 
     {
-        "beacon": {
-            "radius": 4,
-            "lat": 43.161,
-            "expire_datetime": "2016-04-09 19:05:15.193270",
-            "topics": "FeelThBern BernieSanders",
-            "group_id": "None",
-            "description": "Mah test beacon.",
-            "group": null,
-            "creator_id": "93851edd-723a-4a5a-9bec-684ca4218123",
-            "creator": null,
-            "id": "4c85bb4d-4e79-4d93-8820-b265e4b65e6d",
-            "creation_datetime": "2016-04-09 22:35:15",
-            "lng": -77.6109
-        },
+        "lng": -77.6109,
+        "radius": 4,
+        "id": "f5944b18-19d1-42b9-83e6-611af4aabac5",
+        "lat": 43.161,
+        "expire_datetime": "2016-04-09 21:25:41.490913",
+        "creator": null,
+        "description": "Mah test beacon.",
+        "group_id": "None",
+        "creation_datetime": "2016-04-10 00:55:41",
+        "creator_id": "efb539b5-d470-44ce-974f-4413c807ed44",
         "topics": [
-            {
-                "beacon_id": "None",
-                "id": "995be906-1878-4d69-9598-28bd4fa484e8",
-                "topic": "feelthbern",
-                "creation_datetime": "2016-04-09 22:35:15"
-            },
-            {
-                "beacon_id": "None",
-                "id": "6ef0a0f5-0359-4e1e-b8ec-e8cb220a87f7",
-                "topic": "berniesanders",
-                "creation_datetime": "2016-04-09 22:35:15"
-            }
+            "#FeelTheBern",
+            "#BernieSanders"
         ]
     }
 
